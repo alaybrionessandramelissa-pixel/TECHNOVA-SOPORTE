@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TECHNOVA | Soporte Técnico</title>
+
+    <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <div class="logo">
+            <img src="imagenes/logo.png" alt="Logo TECHNOVA">
+            <h2>TECHNOVA</h2>
+        </div>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="evolucion.html">Evolución</a>
+            <a href="internos.html">Componentes internos</a>
+            <a href="externos.html">Componentes externos</a>
+            <a href="funcionamiento.html">Funcionamiento</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="bienvenida">
+            <h1>Explora el mundo de la informática</h1>
+
+            <p>
+                Descubre, aprende y conoce cómo funciona
+                una computadora.
+            </p>
+        </section>
+
+        <!-- CARRUSEL DE IMÁGENES -->
+        <section class="carrusel">
+
+            <div class="diapositiva activa">
+                <a href="evolucion.html">
+                    <img src="imagenes/banner-evolucion.jpg"
+                    alt="Evolución de las computadoras">
+                </a>
+            </div>
+
+            <div class="diapositiva">
+                <a href="internos.html">
+                    <img src="imagenes/banner-internos.jpg"
+                    alt="Componentes internos">
+                </a>
+            </div>
+
+            <div class="diapositiva">
+                <a href="externos.html">
+                    <img src="imagenes/banner-externos.jpg"
+                    alt="Componentes externos">
+                </a>
+            </div>
+
+            <div class="diapositiva">
+                <a href="funcionamiento.html">
+                    <img src="imagenes/banner-funcionamiento.jpg"
+                    alt="Funcionamiento de una computadora">
+                </a>
+            </div>
+
+            <button class="anterior" onclick="cambiar(-1)">❮</button>
+            <button class="siguiente" onclick="cambiar(1)">❯</button>
+
+            <div class="indicadores" id="indicadores"></div>
+
+        </section>
+
+        <!-- PRESENTACIÓN -->
+        <section class="presentacion">
+
+            <h2>Bienvenido a TECHNOVA</h2>
+
+            <p>
+                Un espacio educativo dedicado al conocimiento
+                de las computadoras, sus componentes,
+                evolución y funcionamiento.
+            </p>
+
+        </section>
+
+        <!-- SECCIONES DEL SITIO -->
+        <section class="seccion-paginas">
+
+            <h2>Explora nuestros contenidos</h2>
+
+            <div class="tarjetas">
+
+                <a href="evolucion.html" class="tarjeta">
+                    <h3>Historia y evolución</h3>
+                    <p>Conoce cómo han cambiado las computadoras.</p>
+                </a>
+
+                <a href="internos.html" class="tarjeta">
+                    <h3>Componentes internos</h3>
+                    <p>Descubre las piezas internas del equipo.</p>
+                </a>
+
+                <a href="externos.html" class="tarjeta">
+                    <h3>Componentes externos</h3>
+                    <p>Conoce los dispositivos periféricos.</p>
+                </a>
+
+                <a href="funcionamiento.html" class="tarjeta">
+                    <h3>Funcionamiento</h3>
+                    <p>Comprende cómo trabaja una computadora.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <h3>TECHNOVA</h3>
+        <p>Tecnología que conecta con el conocimiento.</p>
+        <p>Proyecto educativo de Soporte Técnico.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
