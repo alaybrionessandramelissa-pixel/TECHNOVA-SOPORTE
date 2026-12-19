@@ -1,1 +1,1103 @@
+/* =================================
+   TECHNOVA - DISEÑO PRINCIPAL
+================================= */
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F2F7FD;
+    color: #263B55;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    width: 100%;
+    min-height: 90px;
+    background: rgba(255, 255, 255, 0.97);
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 15px rgba(70, 115, 160, 0.12);
+    position: relative;
+    z-index: 10;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    color: #438BCB;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+}
+
+/* MENÚ */
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu a {
+    color: #365B80;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #8877CC;
+}
+
+/* BIENVENIDA */
+
+.bienvenida {
+    text-align: center;
+    padding: 40px 15px 30px;
+    background: linear-gradient(
+        120deg,
+        #EAF5FF,
+        #F3F0FF,
+        #E9F6F5
+    );
+}
+
+.bienvenida h1 {
+    font-size: 32px;
+    color: #397EB8;
+    margin-bottom: 10px;
+}
+
+.bienvenida p {
+    font-size: 16px;
+    color: #617D9B;
+}
+
+/* CARRUSEL */
+
+.carrusel {
+    width: 92%;
+    max-width: 1500px;
+    margin: 25px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(57, 111, 160, 0.18);
+}
+
+.diapositiva {
+    display: none;
+}
+
+.diapositiva.activa {
+    display: block;
+    animation: aparecer 0.8s ease;
+}
+
+.diapositiva img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1673 / 525;
+    object-fit: cover;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* FLECHAS DEL CARRUSEL */
+
+.anterior,
+.siguiente {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.85);
+    color: #397EB8;
+    border: none;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.anterior {
+    left: 15px;
+}
+
+.siguiente {
+    right: 15px;
+}
+
+.anterior:hover,
+.siguiente:hover {
+    background: #DCEBFA;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* INDICADORES */
+
+.indicadores {
+    position: absolute;
+    bottom: 13px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+}
+
+.punto {
+    width: 11px;
+    height: 11px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+}
+
+.punto.seleccionado {
+    background: #8877CC;
+    transform: scale(1.3);
+}
+
+/* PRESENTACIÓN */
+
+.presentacion {
+    text-align: center;
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.presentacion h2 {
+    color: #438BCB;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.presentacion p {
+    color: #637D98;
+    font-size: 16px;
+}
+
+/* TARJETAS */
+
+.seccion-paginas {
+    padding: 35px 6% 60px;
+    text-align: center;
+}
+
+.seccion-paginas h2 {
+    color: #397EB8;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #263B55;
+    box-shadow: 0 5px 18px rgba(80, 120, 160, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(80, 120, 160, 0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    color: #438BCB;
+    padding: 15px 12px 5px;
+}
+
+.tarjeta p {
+    color: #71849A;
+    padding: 5px 15px 20px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #263B55;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #D5E5F5;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 700px) {
+
+    .encabezado {
+        justify-content: center;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .bienvenida h1 {
+        font-size: 24px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .carrusel {
+        width: 96%;
+    }
+
+    .anterior,
+    .siguiente {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+}
+
+.componente {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #f0f6ff;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 16px;
+    border: 1px solid #dce9f7;
+    box-shadow: 0 4px 12px rgba(80, 120, 160, 0.08);
+}
+
+.componente:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+.componente img {
+    width: 280px;
+    height: 210px;
+    object-fit: contain;
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.componente h2 {
+    color: #477da8;
+    margin-bottom: 12px;
+}
+
+.componente p,
+.componente li {
+    color: #526477;
+    line-height: 1.8;
+}
+
+.componente ul {
+    padding-left: 22px;
+    margin-top: 12px;
+}
+
+.componente li {
+    margin-bottom: 7px;
+}
+
+@media (max-width: 650px) {
+    .componente,
+    .componente:nth-of-type(even) {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .componente img {
+        width: 100%;
+        height: 220px;
+    }
+}
+/* MEJORAS PARA LA PÁGINA DE COMPONENTES INTERNOS */
+
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+}
+
+.componente {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 35px 0;
+    padding: 25px;
+    background-color: #f4f8fc;
+    border-radius: 15px;
+}
+
+.componente img {
+    width: 260px;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.componente h2 {
+    color: #526f9b;
+    margin-bottom: 15px;
+}
+
+.componente p,
+.componente li {
+    color: #465365;
+    line-height: 1.7;
+}
+
+.componente ul {
+    padding-left: 22px;
+}
+
+@media (max-width: 700px) {
+    .componente {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .componente img {
+        max-width: 100%;
+    }
+}
+.tarjetas-perifericos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.tarjeta-periferico {
+    background: #f0f6ff;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #dce9f7;
+}
+
+.tarjeta-periferico h2 {
+    color: #477da8;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-periferico p,
+.tarjeta-periferico li {
+    color: #526477;
+    line-height: 1.7;
+}
+
+.tarjeta-periferico ul {
+    padding-left: 22px;
+    margin-top: 12px;
+}
+
+@media (max-width: 750px) {
+    .tarjetas-perifericos {
+        grid-template-columns: 1fr;
+    }
+}
+/* =================================
+   PAGINA DE DISPOSITIVOS EXTERNOS
+================================= */
+
+.pagina-externos {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.introduccion-externos {
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.introduccion-externos h1 {
+    color: #52749e;
+    margin-bottom: 20px;
+}
+
+.introduccion-externos p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.grupo-perifericos {
+    background: #f3f7fc;
+    padding: 28px;
+    margin: 30px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(60, 90, 130, 0.08);
+}
+
+.grupo-perifericos h2 {
+    color: #52749e;
+    margin-bottom: 20px;
+}
+
+.imagen-subtema {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 280px;
+    object-fit: contain;
+    margin: 15px auto 25px;
+    border-radius: 12px;
+}
+
+.grupo-perifericos p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.grupo-perifericos h3 {
+    color: #627fa5;
+    margin: 20px 0 12px;
+}
+
+.grupo-perifericos ul {
+    padding-left: 25px;
+}
+
+.grupo-perifericos li {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.grupo-perifericos strong {
+    color: #405e86;
+}
+
+.conclusion-externos {
+    padding: 30px;
+    margin: 30px 0;
+    background: #eaf2fa;
+    border-radius: 16px;
+}
+
+.conclusion-externos h2 {
+    color: #52749e;
+    margin-bottom: 15px;
+}
+
+.conclusion-externos p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.video-educativo {
+    text-align: center;
+    padding: 25px;
+    margin: 35px 0;
+}
+
+.video-educativo h2 {
+    color: #52749e;
+    margin-bottom: 15px;
+}
+
+.video-educativo p {
+    color: #465365;
+    line-height: 1.7;
+}
+
+.contenedor-video {
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto;
+    aspect-ratio: 16 / 9;
+}
+
+.contenedor-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 14px;
+}
+
+.video-educativo a {
+    color: #52749e;
+    font-weight: bold;
+}
+
+.navegacion-paginas {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.navegacion-paginas a {
+    color: #52749e;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 18px;
+    background: #edf3fa;
+    border-radius: 10px;
+}
+
+.navegacion-paginas a:hover {
+    background: #dce9f7;
+}
+
+@media (max-width: 700px) {
+    .pagina-externos {
+        width: 94%;
+    }
+
+    .grupo-perifericos {
+        padding: 20px;
+    }
+
+    .imagen-subtema {
+        height: 210px;
+    }
+
+    .navegacion-paginas {
+        flex-direction: column;
+    }
+
+    .navegacion-paginas a {
+        text-align: center;
+    }
+}
+/* =================================
+   PAGINA DE FUNCIONAMIENTO
+================================= */
+
+.pagina-funcionamiento {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.intro-funcionamiento {
+    text-align: center;
+    padding: 25px;
+}
+
+.intro-funcionamiento h1 {
+    color: #52749e;
+    margin-bottom: 20px;
+}
+
+.intro-funcionamiento p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN GRANDE */
+
+.imagen-funcionamiento {
+    text-align: center;
+    margin: 30px 0 45px;
+}
+
+.imagen-funcionamiento img {
+    display: block;
+    width: 100%;
+    max-height: 490px;
+    object-fit: contain;
+    border-radius: 16px;
+    margin: auto;
+}
+
+.imagen-funcionamiento p {
+    color: #718096;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* ETAPAS */
+
+.etapas-funcionamiento > h2,
+.interaccion-componentes h2,
+.hardware-software h2,
+.importancia-funcionamiento h2,
+.video-funcionamiento h2 {
+    color: #52749e;
+    margin-bottom: 20px;
+}
+
+.etapas-funcionamiento > p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.etapa {
+    background: #f3f7fc;
+    padding: 28px;
+    border-radius: 15px;
+    margin: 25px 0;
+    border-left: 5px solid #a9c4e2;
+}
+
+.etapa h3 {
+    color: #52749e;
+    margin-bottom: 15px;
+}
+
+.etapa p,
+.etapa li {
+    color: #465365;
+    line-height: 1.8;
+}
+
+.etapa ul {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+.etapa li {
+    margin-bottom: 9px;
+}
+
+/* INTERACCIÓN */
+
+.interaccion-componentes,
+.hardware-software,
+.importancia-funcionamiento {
+    padding: 28px;
+    margin: 30px 0;
+    background: #edf3fa;
+    border-radius: 15px;
+}
+
+.interaccion-componentes p,
+.hardware-software p,
+.importancia-funcionamiento p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 13px;
+}
+
+/* HARDWARE Y SOFTWARE */
+
+.concepto-funcionamiento {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 18px 0;
+}
+
+.concepto-funcionamiento h3 {
+    color: #627fa5;
+    margin-bottom: 12px;
+}
+
+/* VIDEO Y ENLACES */
+
+.video-funcionamiento {
+    text-align: center;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.video-funcionamiento p {
+    color: #465365;
+    line-height: 1.8;
+}
+
+.video-funcionamiento a {
+    color: #52749e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.video-funcionamiento a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .pagina-funcionamiento {
+        width: 94%;
+    }
+
+    .intro-funcionamiento {
+        padding: 15px;
+    }
+
+    .etapa,
+    .interaccion-componentes,
+    .hardware-software,
+    .importancia-funcionamiento {
+        padding: 20px;
+    }
+
+    .imagen-funcionamiento img {
+        max-height: 300px;
+    }
+}
+/* =================================
+   PAGINA DE EVOLUCION
+================================= */
+
+.pagina-evolucion {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.intro-evolucion {
+    text-align: center;
+    padding: 25px;
+}
+
+.intro-evolucion h1 {
+    color: #52749e;
+    margin-bottom: 20px;
+}
+
+.intro-evolucion p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-evolucion {
+    text-align: center;
+    margin: 30px 0 45px;
+}
+
+.imagen-evolucion img {
+    display: block;
+    width: 100%;
+    max-height: 490px;
+    object-fit: contain;
+    border-radius: 16px;
+    margin: auto;
+}
+
+.imagen-evolucion p {
+    color: #718096;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* SECCIONES DE CONTENIDO */
+
+.antecedentes-evolucion,
+.generacion,
+.comparacion-evolucion,
+.importancia-evolucion {
+    background: #f3f7fc;
+    padding: 28px;
+    border-radius: 15px;
+    margin: 28px 0;
+}
+
+.antecedentes-evolucion h2,
+.generacion h2,
+.comparacion-evolucion h2,
+.importancia-evolucion h2 {
+    color: #52749e;
+    margin-bottom: 18px;
+}
+
+.antecedentes-evolucion p,
+.generacion p,
+.comparacion-evolucion p,
+.importancia-evolucion p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.antecedentes-evolucion ul,
+.generacion ul,
+.comparacion-evolucion ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.antecedentes-evolucion li,
+.generacion li,
+.comparacion-evolucion li {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.antecedentes-evolucion strong,
+.generacion strong,
+.comparacion-evolucion strong {
+    color: #405e86;
+}
+
+/* GENERACIONES */
+
+.generacion {
+    border-left: 5px solid #a9c4e2;
+}
+
+.generacion h2 {
+    border-bottom: 1px solid #d7e3f0;
+    padding-bottom: 12px;
+}
+
+/* RECURSO EDUCATIVO */
+
+.recurso-evolucion {
+    text-align: center;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+.recurso-evolucion h2 {
+    color: #52749e;
+    margin-bottom: 15px;
+}
+
+.recurso-evolucion p {
+    color: #465365;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.recurso-evolucion a {
+    color: #52749e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.recurso-evolucion a:hover {
+    text-decoration: underline;
+}
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 700px) {
+    .pagina-evolucion {
+        width: 94%;
+    }
+
+    .intro-evolucion {
+        padding: 15px;
+    }
+
+    .antecedentes-evolucion,
+    .generacion,
+    .comparacion-evolucion,
+    .importancia-evolucion {
+        padding: 20px;
+    }
+
+    .imagen-evolucion img {
+        max-height: 300px;
+    }
+}
+/* =================================
+   ENCABEZADO UNIFICADO DE TECHNOVA
+================================= */
+
+body > header {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px 5%;
+    margin: 0;
+}
+
+body > header .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+body > header .logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+body > header .logo h1 {
+    margin: 0;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+body > header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+body > header nav a {
+    display: inline-block;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 10px 12px;
+}
+
+@media (max-width: 850px) {
+    body > header {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    body > header nav {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 500px) {
+    body > header nav {
+        gap: 5px;
+    }
+
+    body > header nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+/* VIDEOS DE TECHNOVA */
+
+.seccion-video {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.contenedor-video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #dceaf5;
+}
+
+.contenedor-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+/* TARJETA DE VIDEO - TECHNOVA */
+
+.seccion-video {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    text-align: center;
+    background: #edf6fc;
+    border: 1px solid #c9e1f2;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(80, 130, 170, 0.10);
+}
+
+.seccion-video h2 {
+    color: #315b7a;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.seccion-video p {
+    color: #526b7d;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.boton-youtube {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #cce6f7;
+    color: #245477;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.boton-youtube:hover {
+    background: #b4d9f0;
+    transform: translateY(-2px);
+}
